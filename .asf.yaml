@@ -1,10 +1,10 @@
 github:
   description: "Apache Sling MCP Server Contributions"
   labels:
-    - "sling"
-    - "java"
-    - "mcp"
-  homepage:  "https://sling.apache.org"
+  - "sling"
+  - "java"
+  - "mcp"
+  homepage: "https://sling.apache.org"
   pull_requests:
     del_branch_on_merge: true
   protected_branches:
@@ -17,6 +17,8 @@ github:
   - "INFRA"
   - "FELIX"
   - "MNG"
+  features:
+    issues: true
 notifications:
   jira_options: "link"
   pullrequests_bot_sonarcloud: "commits@sling.apache.org"
